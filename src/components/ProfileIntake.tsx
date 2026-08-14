@@ -110,85 +110,10 @@ export default function ProfileIntake({ onAnalysisComplete, isAnalyzing, setIsAn
         </p>
       </div>
       
-      <div className="card">
-        <h2 style={{ fontSize: 20, marginBottom: 20 }}>1. Basic Information</h2>
-        
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 24 }}>
-          <div className="form-group">
-            <label className="form-label">Full Name</label>
-            <input type="text" className="form-input" placeholder="e.g. Jane Doe" value={fullName} onChange={e => setFullName(e.target.value)} />
-          </div>
-          <div className="form-group">
-            <label className="form-label">Email Address</label>
-            <input type="email" className="form-input" placeholder="jane.doe@example.com" value={email} onChange={e => setEmail(e.target.value)} />
-          </div>
-          <div className="form-group">
-            <label className="form-label">Current Job Title</label>
-            <input type="text" className="form-input" placeholder="e.g. Senior Software Engineer" value={jobTitle} onChange={e => setJobTitle(e.target.value)} />
-          </div>
-          <div className="form-group">
-            <label className="form-label">Field of Expertise</label>
-            <input type="text" className="form-input" placeholder="e.g. Artificial Intelligence" value={expertise} onChange={e => setExpertise(e.target.value)} />
-          </div>
-          <div className="form-group">
-            <label className="form-label">Years of Experience</label>
-            <input type="number" className="form-input" defaultValue={0} min={0} />
-          </div>
-        </div>
-      </div>
+
 
       <div className="card">
-        <h2 style={{ fontSize: 20, marginBottom: 24 }}>2. Confirm Professional Details</h2>
-        
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 24 }}>
-          <div className="form-group">
-            <label className="form-label">Current Visa Status</label>
-            <select className="form-select">
-              <option>H-1B</option>
-              <option>L-1</option>
-              <option>F-1 (OPT)</option>
-              <option>O-1</option>
-              <option>Other</option>
-            </select>
-          </div>
-          
-          <div className="form-group">
-            <label className="form-label">Peer-Reviewed Publications</label>
-            <input type="number" className="form-input" defaultValue={0} min={0} />
-          </div>
-
-          <div className="form-group">
-            <label className="form-label">Highest Degree Earned</label>
-            <select className="form-select">
-              <option>Ph.D.</option>
-              <option>Master's (US)</option>
-              <option>Master's (Foreign)</option>
-              <option>Bachelor's (US)</option>
-              <option>Bachelor's (Foreign)</option>
-              <option>Other</option>
-            </select>
-          </div>
-          
-          <div className="form-group">
-            <label className="form-label">Total Citations</label>
-            <input type="number" className="form-input" defaultValue={0} min={0} />
-          </div>
-        </div>
-
-        <div className="form-group" style={{ marginTop: 12 }}>
-          <label className="form-label">Current Salary Tier (USD)</label>
-          <select className="form-select" style={{ width: '100%' }}>
-            <option>Under $100k</option>
-            <option>$100k - $150k</option>
-            <option>$150k - $200k</option>
-            <option>$200k - $250k</option>
-            <option>$250k+</option>
-          </select>
-        </div>
-      </div>
-
-      <div className="card">
-        <h2 style={{ fontSize: 20, marginBottom: 20 }}>3. Document Upload</h2>
+        <h2 style={{ fontSize: 20, marginBottom: 20 }}>Document Upload</h2>
         
         <div className="file-drop-area">
           <input 
