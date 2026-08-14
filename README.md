@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BeyondH1B: AI Strategy Engine
 
-## Getting Started
+BeyondH1B is a premium, AI-powered web application designed to help highly skilled professionals evaluate their eligibility for O-1A (Non-immigrant) and EB-1A (Extraordinary Ability) visas. 
 
-First, run the development server:
+Instead of relying on rigid, manual intake forms, the application allows users to upload unstructured resume data. The backend leverages the **Gemini AI API** to parse the professional experience, mathematically map achievements against rigorous USCIS legal criteria, and generate a personalized "Executive Dossier."
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Smart Intake:** Upload a raw text resume and let the AI automatically extract your Name, Job Title, and Contact Information.
+- **Dynamic Criteria Mapping:** The AI scores your resume against the 8 primary USCIS criteria (e.g., Publications, High Salary, Judging, Original Contributions).
+- **Interactive Analytics:** Visualizes your criteria strengths and weaknesses using a dynamic Radar Chart.
+- **O-1A vs EB-1A Readiness:** Calculates an estimated readiness score for both visa pathways.
+- **Executive Dossier:** Generates a formal, printable letterhead report summarizing the AI's findings, highlighting critical gaps, and suggesting an estimated timeline to file.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🏗️ Architecture & Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This project was built focusing on a modern, ultra-premium User Experience and strict AI data enforcement.
 
-## Learn More
+- **Frontend Framework:** [Next.js (App Router)](https://nextjs.org/) & React
+- **Styling:** Custom CSS with Glassmorphism, CSS Grid/Flexbox, and Lucide React icons.
+- **Data Visualization:** [Recharts](https://recharts.org/) for the Radar and Progress charts.
+- **AI Integration:** `@google/genai` SDK using the `gemini-flash-latest` model.
+- **Data Enforcement:** Uses strict JSON Schema (`Type.ARRAY` of `Type.OBJECT`) to mathematically force the LLM to output reliable, structured criteria arrays rather than open-ended string maps.
 
-To learn more about Next.js, take a look at the following resources:
+## ⚙️ Getting Started
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Prerequisites
+- Node.js (v18 or higher)
+- A Google Gemini API Key
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Installation
 
-## Deploy on Vercel
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/santhoshkande1/BeyondH1B.git
+   cd BeyondH1B
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+3. **Set up your environment variables:**
+   Create a `.env.local` file in the root directory and add your Gemini API key:
+   ```env
+   GEMINI_API_KEY="your_api_key_here"
+   ```
+
+4. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## ⚠️ Disclaimer
+
+**CONFIDENTIAL & PRIVILEGED:** This application is an AI strategy engine designed for analytical and educational purposes based on general interpretations of USCIS adjudicatory trends. It does **NOT** constitute official legal advice, nor does it guarantee visa approval. Candidates must consult with a licensed, qualified US immigration attorney to verify these findings and formally prepare a petition.
