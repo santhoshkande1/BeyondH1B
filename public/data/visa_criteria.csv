@@ -1,0 +1,10 @@
+category,criterion_name,description,weight,evidence_examples,gap_recommendation
+O-1A / EB-1A,Publications,Peer-Reviewed Publications & Citations,0.20,"Journal articles, conference proceedings, citations on Google Scholar","Publish 2 high-impact review papers in Q1 journals."
+O-1A / EB-1A,Critical Role,Critical/Essential Role in Organization,0.25,"Letter from CEO, press releases showing your impact, high salary","Request letter from C-level executive confirming your specialized contributions."
+O-1A / EB-1A,High Salary,High Remuneration / Salary Benchmarks,0.15,"W-2 forms, employment contracts, industry salary surveys","Compare salary to top 10% in region/field using official labor data."
+O-1A / EB-1A,Awards,National/International Prizes & Awards,0.15,"International Hackathon winner, prestigious fellowships","Target specific industry awards or prestigious fellowships."
+O-1A / EB-1A,Original Contributions,"Original Scientific, Technological, or Business Contributions",0.15,"Patents, open source contributions, impactful algorithms","File provisional patents or significantly contribute to major open source projects."
+O-1A / EB-1A,Media,Major Press & Media Coverage,0.10,"Articles in TechCrunch, Forbes, specialized industry media","Hire PR consultant or publish thought-leadership articles in major trade magazines."
+EB-2 NIW,Advanced Degree,U.S. Master's or Foreign Equivalent,0.30,"Master's degree diploma, credentials evaluation","If holding a Bachelor's, gather proof of 5 years of progressive post-degree experience."
+EB-2 NIW,National Importance,Endeavor has Substantial Merit & National Importance,0.40,"Detailed business plan, expert letters highlighting industry-wide impact","Draft a comprehensive statement framing your work around US national interests (e.g., economy, health, tech)."
+EB-2 NIW,Well Positioned,Well Positioned to Advance the Endeavor,0.30,"Record of success, patents, significant citations, startup funding","Compile a portfolio of past successes proving you can execute your proposed endeavor."

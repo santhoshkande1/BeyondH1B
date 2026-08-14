@@ -1,0 +1,63 @@
+Santhosh Kande
+Senior AI Research Scientist
+Location: San Francisco, CA | Email: [REDACTED] | Phone: [REDACTED]
+LinkedIn: [REDACTED] | GitHub: [REDACTED]
+
+PROFESSIONAL SUMMARY
+Highly accomplished AI Research Scientist with over 8 years of experience spearheading advanced machine learning research and deploying scalable AI systems. Recognized expert in Natural Language Processing (NLP) and generative models, with a proven track record of solving critical business challenges through original algorithmic contributions. Demonstrated ability to lead cross-functional research teams, resulting in patented technologies and significant revenue growth for top-tier technology firms.
+
+PROFESSIONAL EXPERIENCE
+
+Google (Alphabet Inc.) | Mountain View, CA
+Senior AI Research Scientist | Jan 2021 – Present
+• Led a team of 12 researchers and engineers in developing a novel sparse-attention mechanism for Large Language Models (LLMs), reducing inference latency by 45% and saving an estimated $12M annually in compute costs.
+• Played a critical and essential role in the core architecture team for the Gemini model family, directly contributing to the multimodal processing pipeline.
+• Filed 3 US patents for original contributions to distributed training algorithms for deep neural networks.
+• Commanded a base salary of $320,000 + equity, placing in the 95th percentile of AI researchers nationwide, demonstrating exceptional valuation by the industry.
+• Acted as the lead technical spokesperson at Google I/O, presenting the new architecture to an audience of over 5,000 developers.
+
+OpenAI | San Francisco, CA
+Machine Learning Engineer | Aug 2018 – Dec 2020
+• Designed and implemented reinforcement learning from human feedback (RLHF) pipelines that improved model safety metrics by 30%.
+• Authored 4 peer-reviewed papers published in top-tier conferences (NeurIPS, ICML), which have collectively garnered over 1,200 citations to date.
+• Served as a peer reviewer for the Journal of Artificial Intelligence Research (JAIR) and judged over 15 submissions for the 2020 ACL conference.
+• Developed an original open-source library for efficient tensor parallelization that is now used by over 500 organizations globally.
+
+Stanford University | Stanford, CA
+Graduate Research Assistant (AI Lab) | Sep 2014 – May 2018
+• Conducted pioneering research on unsupervised learning techniques for low-resource languages under the supervision of Dr. Andrew Ng.
+• Secured a $150,000 grant from the National Science Foundation (NSF) for original research on algorithmic bias mitigation.
+
+EDUCATION
+Ph.D. in Computer Science (Focus: Artificial Intelligence)
+Stanford University | Stanford, CA | 2014 – 2018
+Dissertation: "Scalable Unsupervised Representation Learning for Multilingual NLP"
+
+Master of Science in Computer Science
+Massachusetts Institute of Technology (MIT) | Cambridge, MA | 2012 – 2014
+GPA: 3.9/4.0
+
+Bachelor of Science in Computer Engineering
+University of California, Berkeley | Berkeley, CA | 2008 – 2012
+
+PUBLICATIONS & SCHOLARLY ARTICLES
+1. Kande, S., et al. (2022). "Sparse Attention via Dynamic Token Routing." Advances in Neural Information Processing Systems (NeurIPS). Citations: 450.
+2. Kande, S. & Smith, J. (2020). "Evaluating RLHF for Multimodal Systems." International Conference on Machine Learning (ICML). Citations: 310.
+3. Kande, S. (2019). "Zero-Shot Cross-Lingual Transfer with Contrastive Learning." Association for Computational Linguistics (ACL). Citations: 420.
+4. Kande, S. (2018). "Mitigating Bias in Unsupervised Embeddings." Journal of Artificial Intelligence Research (JAIR). Citations: 185.
+
+PATENTS
+1. US Patent App. 17/123,456 (Pending): "System and Method for Dynamic Token Routing in Neural Networks."
+2. US Patent App. 16/987,654 (Granted): "Efficient Tensor Parallelization for Distributed Training."
+3. US Patent App. 16/555,123 (Granted): "Adaptive Reward Modeling for Reinforcement Learning Systems."
+
+PROFESSIONAL MEMBERSHIPS & SERVICE
+• Senior Member, IEEE (Institute of Electrical and Electronics Engineers)
+• Member, Association for the Advancement of Artificial Intelligence (AAAI)
+• Technical Program Committee Member: NeurIPS 2021, ICML 2022, ACL 2023.
+• Peer Reviewer: Nature Machine Intelligence, JAIR.
+
+AWARDS & HONORS
+• "Best Paper Award" at ACL 2019 for research on cross-lingual transfer.
+• Google AI "Impact Award" (2022) for contributions to inference optimization.
+• NSF Graduate Research Fellowship (2014).
