@@ -118,7 +118,7 @@ export default function ProfileIntake({ onAnalysisComplete, isAnalyzing, setIsAn
         <div className="file-drop-area">
           <input 
             type="file" 
-            accept=".pdf,.txt" 
+            accept=".pdf,.txt,.docx,.doc"
             onChange={handleFileUpload}
             style={{ display: 'none' }}
             id="file-upload"
@@ -126,7 +126,7 @@ export default function ProfileIntake({ onAnalysisComplete, isAnalyzing, setIsAn
           <label htmlFor="file-upload" style={{ cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
             <Upload size={40} color="var(--primary)" style={{ marginBottom: 16 }} />
             <span style={{ fontWeight: 600, fontSize: 18, marginBottom: 8, color: 'var(--primary)' }}>Click to upload Resume/CV</span>
-            <span style={{ color: 'var(--text-muted)', fontSize: 14 }}>Accepts PDF or TXT up to 5MB</span>
+            <span style={{ color: 'var(--text-muted)', fontSize: 14 }}>Accepts PDF, TXT, or DOCX up to 5MB</span>
           </label>
         </div>
         
